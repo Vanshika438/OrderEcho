@@ -1,0 +1,13 @@
+# Raw dataset & local SQLite database (too large for GitHub)
+data/
+olist.db
+
+# Jupyter & Python cache files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# VS Code / OS files
+.vscode/
+.DS_Store
+Thumbs.db
